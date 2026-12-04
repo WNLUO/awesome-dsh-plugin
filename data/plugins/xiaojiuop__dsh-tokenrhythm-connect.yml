@@ -1,0 +1,7 @@
+url: https://github.com/xiaojiuop/dsh-tokenrhythm-connect
+name: xiaojiuop/dsh-tokenrhythm-connect
+category: model
+tarball: https://github.com/xiaojiuop/dsh-tokenrhythm-connect/releases/download/v0.1.1/dsh-tokenrhythm-connect-0.1.1.tgz
+description:
+  en: "TokenRhythm multi-model connector for DSH: model catalog, OpenAI-protocol chat completion and an account-balance card in the settings UI for the TokenRhythm platform. npm package dsh-tokenrhythm-connect."
+  zh: "基元律动连接器：把基元律动（TokenRhythm）的多模型接入 DSH——模型目录、OpenAI 协议对话、设置卡片里的账户余额。npm 包名 dsh-tokenrhythm-connect。"
