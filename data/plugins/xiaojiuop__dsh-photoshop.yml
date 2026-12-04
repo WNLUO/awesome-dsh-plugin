@@ -1,0 +1,7 @@
+url: https://github.com/xiaojiuop/dsh-photoshop
+name: xiaojiuop/dsh-photoshop
+category: tools
+tarball: https://github.com/xiaojiuop/dsh-photoshop/releases/download/v1.0.1/dsh-photoshop-1.0.1.tgz
+description:
+  en: "Photoshop direct-connect for DSH: registers document, layer, text, selection, adjustment, paint and export tools through a local photoshop MCP server (Adobe COM + ExtendScript execution, not simulated clicks). npm package dsh-photoshop."
+  zh: "Photoshop 直连插件：通过本地 photoshop MCP 服务把文档、图层、文字、选区、调整、绘制与导出工具注册给 DSH（Adobe COM/ExtendScript 执行，非模拟点击）。npm 包名 dsh-photoshop。"
