@@ -4,5 +4,4 @@ category: tools
 description:
   en: 'Deterministic context reduction for DeepSeek Harness. Shrinks oversized tool results before the model sees them, always keeps error lines, file:line references and exit codes, marks every omission inline, and reports a checkable receipt. Also ships a context_reduce tool and a non-blocking explanation window. No network, no model calls, no file writes.'
   zh: '面向 DeepSeek Harness 的确定性上下文减少。在工具结果到达模型前压缩长文本，始终保留错误行、file:line 引用与退出码，所有省略就地标记，并给出可核对的统计。另含 context_reduce 工具与不阻塞的说明窗口。不联网、不调用模型、不写文件。'
-  # zh title: 上下文减少
 icon: https://raw.githubusercontent.com/xiaojiuop/dsh-context-slim/main/docs/preview.svg
